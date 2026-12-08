@@ -34,22 +34,3 @@ Each step has a numbered RMarkdown file at the top of the repository and a folde
 | Taxonomy | `04_taxonomy.Rmd` | `gtdbtk/` | GTDB-Tk |
 | Gene annotation | `05_gene_annotation.Rmd` | `prokka/` | Prokka |
 | Metabolic pathways | `06_metabolic_pathways.Rmd` | `minpath/` | MinPath |
-
-`index.Rmd` joins all six steps into one web page. Knit it to make `index.html`.
-
-<!--
-Notes on working in this repository (you can delete this once you've read it):
-
-- Every folder the analysis needs is already here, so you won't need mkdir.
-  If a command complains that a folder doesn't exist, run pwd to check where
-  you are.
-- Run commands in the Terminal, then copy them into a bash chunk in the
-  matching .Rmd. Knitting shows bash chunks but doesn't run them again, so
-  long jobs and sbatch submissions won't be repeated.
-- R chunks run from the top of the repository, so give paths like
-  checkm/checkm_results_bbd.txt.
-- Git ignores everything inside the analysis folders except shell scripts
-  and small summary tables (.txt and .tsv files) saved directly in the
-  folder. Reads, assemblies and bins are far too big for git. Never use
-  git add -f to get around this.
--->
